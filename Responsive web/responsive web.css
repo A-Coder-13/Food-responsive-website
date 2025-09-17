@@ -1,0 +1,251 @@
+*{
+    margin: 0px;
+    padding: 0PX;
+}
+body{
+    padding: 5%;
+}
+.container{
+    display: flex;
+    width: 94vw;
+    }
+/* this css for nav */
+nav{
+    display: flex;
+    flex-direction: column;
+    width: 20%;
+    gap: 40px;
+}
+nav i{
+    color: black;
+    font-size: 30px;
+}
+nav img{
+    height: 100PX;
+    width: 100PX;
+    border-radius: 50%;
+}
+nav ul{
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    gap: 20px;
+}
+a{
+    color: darkturquoise;
+    text-decoration: none;
+    font-size: 20px;
+    display: flex;
+    gap: 10px;
+}
+/* styling main page of web */
+main{
+    width: 76%;
+
+}
+/* section one css */
+.hero-sec-one{
+    background-image: url(https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/newscms/2019_41/3044956/191009-cooking-vegetables-al-1422.jpg);
+    background-size: cover;
+    height: 400px;
+    width: 100%;
+    position: relative;
+}
+.msg-one{
+    background-color:white;
+    color: black;
+    font-style: italic;
+    width: fit-content;
+    padding: 8px 30px;
+    position: absolute;
+    top: 50%;
+}
+.msg-two{
+    background-color: black;
+    color: white;
+    width: fit-content;
+    padding: 8px 30px;
+    position: absolute;
+    top: 60%;
+}
+.hero-sec-two ul{
+    background-color:rgba(0, 206, 209, 0.199);
+    color: darkturquoise;
+
+    list-style: none;
+    display: flex;
+}
+.hero-sec-two ul li{
+    width: 33%;
+    padding: 1%;
+    text-align: center;
+}
+
+/* section one css */
+.inbox-section{
+    display: flex;
+    gap: 10px;
+    padding: 20px 20px;
+    height: 60px;
+    width: 95%;  
+    justify-content: center;
+    align-items: center;
+}
+.envelop{
+    width: 10%;
+    height: 60px;
+}
+.envelop img{
+    width: 80%;
+    height: 80%;
+}
+.inbox-section button{
+    padding: 4px 30px;
+}
+.msg{
+    width: 60%;
+}
+.inbox-section input{
+padding: 2% 2%;
+}
+.reciepees{
+    width: 98%;
+    display: flex;
+    gap: 30px;
+    padding: 10px;
+}
+.reciepees div{
+    width: 23%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.reciepees img{
+    height: 120px;
+    width: 100%;
+}
+
+/* nav for tab */
+@media screen and (min-width: 701px) and (max-width: 1100px){
+    body{
+        padding: 5%;
+    }
+    .container{
+        flex-direction: column;
+    }
+    nav{
+        flex-direction: row;
+        width: 95%;
+        align-items: center;
+        justify-content: space-between;
+        position: sticky;
+        top: 0;
+        padding: 5px 13px;
+    }
+    nav img{
+        height: 50px;
+        width: 50px;
+    }
+    nav ul{
+        flex-direction: row;
+    }
+    nav a{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-size: 7px;
+        gap: 3px;
+
+    }
+    nav i{
+        font-size: 10px;
+    }
+    .containt{
+        display: none;
+    }
+    /* main of web page */
+    main{
+        width: 100%;
+    }
+}
+/* nav for tab */
+@media screen and (min-width: 350px) and (max-width: 700px){
+    body{
+        padding: 0;
+        margin: 0;
+    }
+    .container{
+        width: 100%;
+        flex-direction: column;
+    }
+    nav{
+        flex-direction: column-reverse;
+        background-color: antiquewhite;
+        width: 100%;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+        position: sticky;
+        top: 0;
+    }
+    nav img{
+        height: 50px;
+        width: 50px;
+    }
+    nav ul{
+        flex-direction: row;
+        box-shadow: 0px 2px 3px rgba(0, 0, 0, 0.295);
+    padding: 3px 80px;
+    }
+    nav a{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-size: 7px;
+        gap: 3px;
+    }
+    nav i{
+        font-size: 0;
+    }
+    .containt{
+        display: none;
+    }
+     /* main of web page */
+     main{
+        width: 100%;
+    }
+    .hero-sec-one{
+        height: 300px;
+    }
+    .msg-one{
+        top: 83%;
+        width: 100%;
+        background-color: rgba(255, 255, 255, 0.603);
+        padding: 3px 8px;
+    }
+    .msg-two{
+        top: 93%;
+        width: 95.1%;
+        text-align: justify;
+        padding: 3px 8px;
+        font-size: 13px;
+    }
+
+    /* second section of web */
+    .inbox-section{
+    flex-wrap: wrap;
+    height: 100px;
+    }
+    .msg{
+        width: 80%;
+    }
+    /* Third section of web */
+    .reciepees{
+        flex-wrap: wrap;
+    }
+    .reciepees div{
+        width: 988%;
+        padding: 0px 5%;
+    }
+}
+
